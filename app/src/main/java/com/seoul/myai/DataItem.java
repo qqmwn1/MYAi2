@@ -1,10 +1,24 @@
 package com.seoul.myai;
 
+import androidx.room.Entity;
+import androidx.room.PrimaryKey;
+
+@Entity(tableName = "table")
 public class DataItem {
+    @PrimaryKey(autoGenerate = true)
+    private int id;
 
-    int src;
-    String name;
 
+    private int src;
+    private String name;
+
+    public void setId(int id){
+        this.id = id;
+    }
+
+    public int getId(){
+        return id;
+    }
     public int getSrc() {
         return src;
     }
